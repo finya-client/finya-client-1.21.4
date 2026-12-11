@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lobastorrrr/finya-client-1.21.4/releases/latest"><img src="https://img.shields.io/github/v/release/Lobastorrrr/finya-client-1.21.4?label=download&color=2ea44f" alt="Latest release"></a>
+  <a href="https://github.com/Lobastorrrr/finya-client-1.21.4/releases/latest/download/FinyaClient.jar"><img src="https://img.shields.io/github/v/release/Lobastorrrr/finya-client-1.21.4?label=download&color=2ea44f" alt="Download latest JAR"></a>
   <img src="https://img.shields.io/badge/Minecraft-Java%20Edition-6cae3e" alt="Minecraft Java Edition">
   <img src="https://img.shields.io/badge/Minecraft-1.21.4-8a63d2" alt="Minecraft 1.21.4">
   <img src="https://img.shields.io/badge/Loader-Fabric-d58b35" alt="Fabric">
@@ -15,9 +15,11 @@
 
 ## Скачать
 
-**[Скачать последнюю версию Finya Client](https://github.com/Lobastorrrr/finya-client-1.21.4/releases/latest)** — откройте последний релиз и скачайте файл <strong>FinyaClient.jar</strong> из Assets.
+### [⬇ Скачать FinyaClient.jar](https://github.com/Lobastorrrr/finya-client-1.21.4/releases/latest/download/FinyaClient.jar)
 
-В репозитории размещается только готовый JAR-файл. Исходный код в релиз не включён.
+Это прямая ссылка на последнюю сборку — она сразу скачивает JAR.
+
+**Исходники клиента не опубликованы.** GitHub автоматически показывает архивы `Source code (zip/tar.gz)` у релиза; в них содержится только README, без Java-кода клиента. Для установки скачивайте именно `FinyaClient.jar`.
 
 ## Совместимость
 
@@ -33,8 +35,8 @@
 
 1. Установите Fabric для Minecraft 1.21.4 и запустите профиль один раз.
 2. Установите совместимые версии Fabric API и GeckoLib 4.8.5.
-3. Скачайте <strong>FinyaClient.jar</strong> из раздела [Releases](https://github.com/Lobastorrrr/finya-client-1.21.4/releases/latest).
-4. Поместите JAR в папку <code>mods</code> именно того игрового профиля, которым запускаете Minecraft.
+3. Скачайте `FinyaClient.jar` по кнопке выше.
+4. Поместите JAR в папку `mods` именно того игрового профиля, которым запускаете Minecraft.
 5. Запустите Fabric-профиль.
 
 ## О клиенте
