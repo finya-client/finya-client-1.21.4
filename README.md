@@ -3,6 +3,7 @@
 <p align="center">
   <strong>Клиентский мод для Minecraft Java Edition 1.21.4 на Fabric</strong><br>
   Визуальные настройки, HUD и удобные игровые элементы интерфейса.
+  В первую очередь клиент ориентирован на игру на сервере Wastope.fun.
 </p>
 
 <p align="center">
