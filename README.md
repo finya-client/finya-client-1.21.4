@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lobastorrrr/finya-client-1.21.4/releases/latest/download/FinyaClient.jar"><img src="https://img.shields.io/github/v/release/Lobastorrrr/finya-client-1.21.4?label=download&color=2ea44f" alt="Download latest JAR"></a>
+  <a href="https://github.com/finya-client/finya-client-1.21.4/releases/latest/download/FinyaClient.jar"><img src="https://img.shields.io/github/v/release/finya-client/finya-client-1.21.4?label=download&color=2ea44f" alt="Download latest JAR"></a>
   <img src="https://img.shields.io/badge/Minecraft-Java%20Edition-6cae3e" alt="Minecraft Java Edition">
   <img src="https://img.shields.io/badge/Minecraft-1.21.4-8a63d2" alt="Minecraft 1.21.4">
   <img src="https://img.shields.io/badge/Loader-Fabric-d58b35" alt="Fabric">
@@ -16,7 +16,7 @@
 
 ## Скачать
 
-### [⬇ Скачать FinyaClient.jar](https://github.com/Lobastorrrr/finya-client-1.21.4/releases/latest/download/FinyaClient.jar)
+### [⬇ Скачать FinyaClient.jar](https://github.com/finya-client/finya-client-1.21.4/releases/latest/download/FinyaClient.jar)
 
 Это прямая ссылка на последнюю сборку — она сразу скачивает JAR.
 
